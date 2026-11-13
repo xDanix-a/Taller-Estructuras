@@ -18,6 +18,5 @@ public final class Constantes {
     public static final double NOTA_APROBATORIA = 3.0;
 
     private Constantes() {
-        // No se pueden crear objetos de esta clase
     }
 }
