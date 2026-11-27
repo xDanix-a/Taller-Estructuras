@@ -2,7 +2,7 @@ package estructuras;
 
 import java.util.NoSuchElementException;
 
-// Pila (LIFO): el ultimo en entrar es el primero en salir
+// Pila (LIFO)
 public class Pila<T> {
 
     private class Nodo {

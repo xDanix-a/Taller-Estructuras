@@ -16,10 +16,9 @@ public class ListaEnlazada<T> implements Iterable<T> {
     }
 
     private Nodo cabeza;   // primer nodo
-    private Nodo cola;     // ultimo nodo (para agregar al final rapido)
-    private int tamanio;
+    private Nodo cola;     // ultimo nodo
+    private int tamanio;   //cantidad
 
-    // Agrega al final: O(1)
     public void agregar(T dato) {
         Nodo nuevo = new Nodo(dato);
         if (cabeza == null) {
@@ -31,7 +30,6 @@ public class ListaEnlazada<T> implements Iterable<T> {
         tamanio++;
     }
 
-    // Busca con equals: O(n)
     public boolean contiene(T dato) {
         Nodo actual = cabeza;
         while (actual != null) {

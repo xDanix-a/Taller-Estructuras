@@ -3,7 +3,7 @@ package estructuras;
 import java.util.Iterator;
 import java.util.NoSuchElementException;
 
-// Cola (FIFO): el primero en entrar es el primero en salir
+// Cola (FIFO)
 public class Cola<T> implements Iterable<T> {
 
     private class Nodo {
@@ -15,8 +15,8 @@ public class Cola<T> implements Iterable<T> {
         }
     }
 
-    private Nodo frente;   // el primero (el que sale)
-    private Nodo fin;      // el ultimo (donde se agrega)
+    private Nodo frente;
+    private Nodo fin;
     private int tamanio;
 
     // enqueue: agrega al final
