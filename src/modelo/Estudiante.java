@@ -253,7 +253,7 @@ public class Estudiante extends Persona {
         }
     }
 
-    // SOBRECARGA (overload): mismo nombre, distintos parametros
+    // SOBRECARGA (overload)
     public void mostrarInformacion(boolean detallado) {
         mostrarInformacion();
         if (detallado) {
